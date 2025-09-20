@@ -1,0 +1,7 @@
+Flask>=2.0
+Werkzeug
+Pillow
+opencv-python-headless
+rawpy
+imageio
+tqdm
